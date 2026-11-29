@@ -9,8 +9,6 @@
 
 This repository contains the code and experiments for our study of **trigger-based backdoor (data-poisoning) attacks** on deep learning models that classify pediatric chest X-rays as *normal* or *pneumonia*. We train seven ImageNet-pretrained architectures on clean and poisoned data, measure how stealthy the attack is, look at what the models attend to with explainable AI (XAI), and test whether the run-time defence **STRIP** can catch triggered images.
 
-> **Authors:** Adrita Guha and Ruchika Chaudhary, Department of Computer Science, Asian University for Women, Chattogram, Bangladesh.
-
 ---
 
 ## Key Findings
@@ -55,8 +53,6 @@ The pipeline is four Colab-ready notebooks, run in order. Each notebook reads wh
 │   ├── 2_Training_Evaluating7Models.ipynb  # Train and evaluate 7 models (clean and poisoned)
 │   ├── 3_Results_Ensemble_XAI.ipynb        # Results tables, ensembles, ROC, Grad-CAM / IG
 │   └── 4_StripDetection.ipynb              # STRIP run-time detection
-├── paper/
-│   └── mainBA_AI.tex                       # IEEE conference paper source
 └── README.md
 ```
 
@@ -98,12 +94,10 @@ The pipeline is four Colab-ready notebooks, run in order. Each notebook reads wh
 ### Requirements
 
 The notebooks are written for **Google Colab** (a free T4 GPU is enough) and use Google Drive for storage.
-
 ```bash
 pip install torch torchvision datasets scikit-learn numpy pandas matplotlib
 pip install grad-cam captum
 ```
-
 ### Running the pipeline
 
 1. Open the notebooks in Google Colab and mount your Google Drive when asked.
@@ -133,20 +127,6 @@ To run sensitivity tests (other poison rates or patch sizes), change the setting
 ## Responsible Use
 
 This code is released for **defensive research and education**, to help the community understand and mitigate supply-chain risks in medical imaging AI. The models here are research prototypes and **must not be used for clinical decisions**.
-
-## Citation
-
-If you use this work, please cite:
-
-```bibtex
-@inproceedings{guha_chaudhary_backdoor_cxr,
-  title     = {Backdoor Attacks on Deep Learning Chest X-ray Pneumonia Classifiers:
-               Stealth, Explainability, and STRIP Detection Across Seven Architectures},
-  author    = {Guha, Adrita and Chaudhary, Ruchika},
-  institution = {Asian University for Women},
-  year      = {2026}
-}
-```
 
 ## Acknowledgements
 
