@@ -49,10 +49,10 @@ The pipeline is four Colab-ready notebooks, run in order. Each notebook reads wh
 ```
 .
 ├── notebooks/
-│   ├── 01_BuildPoisonedDataset.ipynb       # Build and save the poisoned dataset
-│   ├── 2_Training_Evaluating7Models.ipynb  # Train and evaluate 7 models (clean and poisoned)
-│   ├── 3_Results_Ensemble_XAI.ipynb        # Results tables, ensembles, ROC, Grad-CAM / IG
-│   └── 4_StripDetection.ipynb              # STRIP run-time detection
+│   ├── 01(BuildPoisonedDataset).ipynb     # Build and save the poisoned dataset
+│   ├── 2(Training&Evaluating7Models).ipynb  # Train and evaluate 7 models (clean and poisoned)
+│   ├── 3(Results_Ensemble_XAI).ipynb        # Results tables, ensembles, ROC, Grad-CAM / IG
+│   └── 4(StripDetection).ipynb              # STRIP run-time detection
 └── README.md
 ```
 
